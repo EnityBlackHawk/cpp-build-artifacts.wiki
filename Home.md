@@ -4,11 +4,16 @@
 
 - [Debug Symbols / DWARF Info](Debug%20Symbols%20DWARF%20Info)
 
-### Repositório
+## Repositório
 
 https://github.com/EnityBlackHawk/cpp-build-artifacts
 
-### Ferramentas já existentes:
+#### Branchs:
+- `master`: Exemplo apenas o binário
+- `gcc_lib`: Exemplo de lib compilando com GCC apenas
+- `cmake_lib`: Exemplo usando lib com CMake
+
+## Ferramentas já existentes:
 
 - [Sentry Docs | Application Performance Monitoring & Error Tracking Software](https://docs.sentry.io/)
 
