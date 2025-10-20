@@ -9,9 +9,9 @@
 https://github.com/EnityBlackHawk/cpp-build-artifacts
 
 #### Branchs:
-- `master`: Exemplo apenas o binário
-- `gcc_lib`: Exemplo de lib compilando com GCC apenas
-- `cmake_lib`: Exemplo usando lib com CMake
+- [`master`](https://github.com/EnityBlackHawk/cpp-build-artifacts): Exemplo apenas o binário
+- [`gcc_lib`](https://github.com/EnityBlackHawk/cpp-build-artifacts/tree/gcc_lib): Exemplo de lib compilando com GCC apenas
+- [`cmake_lib`](https://github.com/EnityBlackHawk/cpp-build-artifacts/tree/cmake_lib): Exemplo usando lib com CMake
 
 ## Ferramentas já existentes:
 
