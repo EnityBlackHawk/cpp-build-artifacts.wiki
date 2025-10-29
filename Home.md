@@ -19,3 +19,4 @@ https://github.com/EnityBlackHawk/cpp-build-artifacts
 
 - [Lib Python para manipular DWARF](https://github.com/eliben/pyelftools)
 - https://man.archlinux.org/man/dladdr.3.en
+- https://github.com/gimli-rs/addr2line
